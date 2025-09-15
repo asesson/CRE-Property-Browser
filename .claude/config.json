@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "enabled": true,
+    "post-tool-use": ".claude/hooks/post-tool-use.sh"
+  },
+  "git": {
+    "auto_commit": true,
+    "auto_push": true,
+    "commit_message_template": "Auto-commit: {files}\n\n🤖 Generated with Claude Code using {tool}\n{timestamp}"
+  }
+}
